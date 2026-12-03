@@ -24,7 +24,7 @@ Developed in the context of research and internship work in subatomic/particle p
 This repository is intended as a portfolio and code-structure reference rather than a data release. The reconstruction workflow and numerical implementation may be extended further, notably through refined track-fitting models, vectorized or compiled SVD/clustering stages, and automated test cases on synthetic benchmarks.
 
 ## Acknowledgements
-I would like to express my gratitude to João Pedro Athayde Marcondes de André and Eric Baussan for their supervision and guidance throughout this work.
+I would like to express my gratitude to João Pedro Athayde Marcondes de André his supervision and guidance throughout this work.
 I also acknowledge the Neutrino Research Group of the Department of Research in Subatomic Physics (DRS), Institut Pluridisciplinaire Hubert Curien (IPHC), CNRS and University of Strasbourg, for providing the scientific environment in which this work was carried out.
 
 ## Author
